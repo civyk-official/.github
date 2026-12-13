@@ -15,6 +15,16 @@
 
 ## Our Tools
 
+### [Civyk Recall](https://github.com/civyk-official/civyk-recall) � Shared Memory and Code Search for AI Coding Agents
+
+When you switch agents or machines, Recall gives the next agent the decisions, known fixes and unfinished work from earlier sessions. Connect through MCP, the command line or the web interface.
+
+- **Start a task** with a brief that includes project rules and open work.
+- **Trace a change** by finding symbols, callers and references in your code.
+- **Review decisions** with a Git history for records you choose to govern.
+
+---
+
 ### [WinWright](https://github.com/civyk-official/civyk-winwright) — Windows Automation for AI Agents
 
 [![GitHub Release](https://img.shields.io/github/v/release/civyk-official/civyk-winwright?label=Release)](https://github.com/civyk-official/civyk-winwright/releases)
@@ -42,21 +52,6 @@ Semantic code intelligence for AI coding agents via MCP. Your code never leaves 
 - **Sub-2ms symbol search** — full index in ~3 seconds, powered by Tree-sitter and SQLite
 - **12 languages** — Python, TypeScript, JavaScript, Java, Go, C#, Rust, Ruby, PHP, T-SQL, PL/SQL, Markdown
 - **Multi-agent** — Claude Code, Cursor, Windsurf, GitHub Copilot, Gemini CLI, and more
-
----
-
-### [Hatch](https://github.com/civyk-official/civyk-hatch) — Spec-Driven Development
-
-[![PyPI](https://img.shields.io/pypi/v/civyk-hatch.svg)](https://pypi.org/project/civyk-hatch/)
-[![MCP](https://img.shields.io/badge/MCP-Compatible-0D9488)](https://modelcontextprotocol.io/)
-
-AI-powered spec-driven development CLI. Brings structure to AI-assisted software building — instead of ad-hoc prompting, it guides AI agents through a defined workflow.
-
-- **Orchestrator** — single-command workflow: constitution → spec → plan → tasks → implement
-- **Auto-resume** — survives AI context limits with zero progress loss
-- **Reverse engineering** — analyze legacy codebases, assess tech debt, generate modernization plans
-- **DeepWiki** — generate comprehensive AI-powered documentation from existing codebases
-- **12+ AI agents** — Claude Code, GitHub Copilot, Cursor, Gemini CLI, Windsurf, and more
 
 ---
 
