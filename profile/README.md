@@ -15,7 +15,7 @@
 
 ## Our Tools
 
-### [Civyk Recall](https://github.com/civyk-official/civyk-recall) — Shared Memory and Code Search for AI Coding Agents
+### [Civyk Recall](https://github.com/civyk-official/civyk-recall) â€” Shared Memory and Code Search for AI Coding Agents
 
 When you switch agents or machines, Recall gives the next agent the decisions, known fixes and unfinished work from earlier sessions. Connect through MCP, the command line or the web interface.
 
