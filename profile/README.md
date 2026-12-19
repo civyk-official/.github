@@ -15,13 +15,18 @@
 
 ## Our Tools
 
-### [Civyk Recall](https://github.com/civyk-official/civyk-recall) — Shared Memory and Code Search for AI Coding Agents
+### [Civyk Recall](https://github.com/civyk-official/civyk-recall) — Shared memory and coordination for AI coding agents
 
-When you switch agents or machines, Recall gives the next agent the decisions, known fixes and unfinished work from earlier sessions. Connect through MCP, the command line or the web interface.
+Start a fix in Claude Code and pick it up in Codex CLI. Recall passes along decisions, known fixes and unfinished work through a self-hosted MCP server.
 
-- **Start a task** with a brief that includes project rules and open work.
-- **Trace a change** by finding symbols, callers and references in your code.
-- **Review decisions** with a Git history for records you choose to govern.
+- **Resume work across six providers.** Compact handoffs keep the next session focused. Optional automatic memory consolidation includes 30-day undo.
+- **Search code by meaning or symbol.** Trace callers, find related tests and generate a repository wiki with local indexing across 11 languages.
+- **Sync skills across five agents.** Share `SKILL.md` files across Claude Code, Codex CLI, Gemini CLI, Antigravity and Cursor.
+- **Coordinate parallel edits.** Opt-in file reservations help Claude Code, Codex CLI and Antigravity avoid collisions. Hooks cover supported edit tools. Shell writes bypass them, and pushes and deployments require separate checks.
+
+Run the server with Docker Compose. The CLI and daemon require Windows x64. Recall is proprietary and free for personal, non-commercial use. Commercial use requires a paid licence per seat.
+
+[Watch the 72-second overview](https://youtu.be/0Z-z9DWzRdA) · [Set up Recall](https://github.com/civyk-official/civyk-recall/blob/main/docs/install.md) · [View the licence](https://github.com/civyk-official/civyk-recall/blob/main/LICENSE)
 
 ---
 
