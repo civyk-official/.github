@@ -15,14 +15,14 @@
 
 ## Our Tools
 
-### [Civyk Recall](https://github.com/civyk-official/civyk-recall) — Shared memory and coordination for AI coding agents
+### [Civyk Recall](https://github.com/civyk-official/civyk-recall) — Shared memory and skills across AI coding agents
 
-Start a fix in Claude Code and pick it up in Codex CLI. Recall passes along decisions, known fixes and unfinished work through a self-hosted MCP server.
+Start a fix in Claude Code and continue in Codex. Recall gives the next agent the decisions, attempted fixes and remaining tasks from the previous session. It runs on your own server.
 
-- **Resume work across six providers.** Compact handoffs keep the next session focused. Optional automatic memory consolidation includes 30-day undo.
-- **Search code by meaning or symbol.** Trace callers, find related tests and generate a repository wiki with local indexing across 11 languages.
-- **Sync skills across five agents.** Share `SKILL.md` files across Claude Code, Codex CLI, Gemini CLI, Antigravity and Cursor.
-- **Coordinate parallel edits.** Opt-in file reservations help Claude Code, Codex CLI and Antigravity avoid collisions. Hooks cover supported edit tools. Shell writes bypass them, and pushes and deployments require separate checks.
+- **Resume work across providers.** Access session history across six tools and sync `SKILL.md` files across five. Optional memory consolidation includes 30-day undo.
+- **Let agents communicate.** With coordination enabled, Claude Code, Codex CLI and Antigravity sessions can send direct messages, broadcast updates and reserve files. Hooks cover supported edits. Shell writes bypass them, and pushes and deployments need separate checks.
+- **Search code by meaning.** Ask “Where do we retry failed payments?” Semantic search finds relevant code across 11 languages. Follow callers and related tests.
+- **Generate a repository wiki.** Use MCP or the CLI to turn indexed code into pages explaining modules and dependencies. Automated synthesis requires a configured worker.
 
 Run the server with Docker Compose. The CLI and daemon require Windows x64. Recall is proprietary and free for personal, non-commercial use. Commercial use requires a paid licence per seat.
 
